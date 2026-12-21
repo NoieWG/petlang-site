@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#ffefcd"/><stop offset="1" stop-color="#e5ae7b"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#fffdf0"/><stop offset="1" stop-color="#b6dcd8"/>
+    </linearGradient>
+    <linearGradient id="fabric">
+      <stop stop-color="#358782"/><stop offset=".4" stop-color="#74c0ae"/>
+      <stop offset=".72" stop-color="#429992"/><stop offset="1" stop-color="#235e63"/>
+    </linearGradient>
+    <g id="side">
+      <path d="M0 0H29L49 246H0" fill="#b9794c"/>
+      <path d="M44 65V142" stroke="#cd8c51" stroke-width="18" stroke-linecap="round"/>
+      <path d="M44 65V140" stroke="#fff5ca" stroke-width="11" stroke-linecap="round" stroke-dasharray="2 22"/>
+      <path d="M-5 -4H60Q53 95 22 165Q41 214 46 264Q28 273 16 266Q9 275 -5 273Z" fill="url(#fabric)" stroke="#296b67" stroke-width="4"/>
+      <path d="M21 0Q20 89 6 157M38 0Q37 87 16 155M10 182Q23 222 17 265" stroke="#236c6a" opacity=".65" stroke-width="6" fill="none"/>
+      <path d="M-4 151L29 159L25 178L-4 172Z" fill="#ffd67f" stroke="#a26740" stroke-width="3"/>
+      <path d="M23 172L33 194" stroke="#c38a4a" stroke-width="4"/>
+      <path d="M27 211Q25 190 34 190Q43 190 45 206Z" fill="#ffe2a6" stroke="#b57b43" stroke-width="3"/>
+    </g>
+  </defs>
+  <path fill="url(#wall)" d="M0 0H320V320H0Z"/>
+  <path d="M0 234H320V320H0Z" fill="#efbe8b"/>
+  <path d="M0 230H320" stroke="#b3714a" stroke-width="12"/>
+  <path d="M0 253H320M0 286H320M83 237L10 320M237 237L310 320M160 237V320" stroke="#d39668" stroke-width="3"/>
+  <rect x="61" y="10" width="198" height="229" rx="31" fill="url(#glass)" stroke="#a3623f" stroke-width="10"/>
+  <rect x="65" y="14" width="190" height="221" rx="27" fill="none" stroke="#ffd894" stroke-width="6"/>
+  <path d="M69 105L145 19H177L69 143ZM69 158L192 19H202L69 171ZM190 230L251 153V180L211 230Z" fill="#fff" opacity=".54"/>
+  <ellipse cx="160" cy="282" rx="130" ry="34" fill="#bb704d"/>
+  <ellipse cx="160" cy="278" rx="127" ry="33" fill="#e99271" stroke="#ffdeaf" stroke-width="5"/>
+  <ellipse cx="160" cy="278" rx="114" ry="26" fill="none" stroke="#ffcea4" stroke-width="3"/>
+  <ellipse cx="155" cy="286" rx="80" ry="14" fill="#804933" opacity=".31"/>
+  <use href="#side"/><use href="#side" transform="translate(320 0) scale(-1 1)"/>
+</svg>
